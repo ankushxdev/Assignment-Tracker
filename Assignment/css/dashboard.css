@@ -1,0 +1,68 @@
+/* Dashboard components shared by student, instructor and admin */
+main > section {
+    margin-bottom: 24px;
+    padding: 26px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+main > section > header h2 { margin-bottom: 5px; font-size: 1.35rem; }
+main > section > header p { color: var(--muted); }
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+.stats-grid > header { grid-column: 1 / -1; margin-bottom: 2px; }
+.stats-grid > article {
+    position: relative;
+    min-width: 0;
+    padding: 22px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #ffffff, #faf8f5);
+    border: 1px solid #ebe7e1;
+    border-radius: 14px;
+    transition: var(--transition);
+}
+.stats-grid > article::before {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 4px;
+    content: "";
+    background: var(--primary);
+}
+.stats-grid > article:hover { border-color: #f4c18e; transform: translateY(-3px); box-shadow: 0 12px 25px rgba(32, 33, 36, 0.08); }
+.stats-grid > article h3 { margin-bottom: 12px; color: var(--muted); font-size: 0.86rem; font-weight: 650; }
+.stats-grid > article p { margin: 0; color: var(--secondary); font-size: 2.15rem; font-weight: 800; line-height: 1.2; }
+.table-section { overflow-x: auto; }
+main table { min-width: 650px; box-shadow: none; }
+main table td { vertical-align: middle; }
+main table td a { display: inline-block; padding: 7px 11px; color: var(--primary-dark); background: var(--primary-light); border-radius: 8px; font-size: 0.84rem; font-weight: 700; white-space: nowrap; }
+main table td a:hover { color: #ffffff; background: var(--primary); }
+#filterForm, #reviewFilterForm {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px 16px;
+    align-items: end;
+    margin-bottom: 22px;
+    padding: 18px;
+    background: #faf8f5;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+#filterForm label, #reviewFilterForm label { margin: 0; }
+#filterForm input, #filterForm select, #reviewFilterForm input, #reviewFilterForm select { margin-bottom: 6px; }
+#filterForm button, #reviewFilterForm button { width: fit-content; }
+#assignmentForm, #submissionForm, #evaluationForm { max-width: 850px; margin: 0 auto; }
+#assignmentForm fieldset, #submissionForm fieldset, #evaluationForm fieldset { padding: 27px; background: #ffffff; }
+#assignmentForm legend, #submissionForm legend, #evaluationForm legend { color: var(--primary-dark); font-size: 1.03rem; }
+#assignmentForm input, #assignmentForm select, #assignmentForm textarea,
+#submissionForm input, #submissionForm select, #submissionForm textarea,
+#evaluationForm input, #evaluationForm select, #evaluationForm textarea { margin-bottom: 8px; }
+#assignmentForm button, #submissionForm button, #evaluationForm button { margin: 18px 9px 0 0; }
+main > section > ul { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; padding: 0; list-style: none; }
+main > section > ul li a { display: inline-flex; padding: 11px 16px; color: var(--primary-dark); background: var(--primary-light); border: 1px solid #f7d3b0; border-radius: 9px; font-weight: 700; }
+main > section > ul li a:hover { color: #ffffff; background: var(--primary); }

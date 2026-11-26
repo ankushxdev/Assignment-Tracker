@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Submissions | Student</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+    <meta name="theme-color" content="#202124">
+</head>
+
+<body>
+
+    <header>
+        <h1><img src="../assets/mark.svg" alt="" class="brand-mark">My Submission History</h1>
+
+        <nav aria-label="Student Navigation">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="assignments.html">Assignments</a>
+            <a href="submissions.html" aria-current="page">Submissions</a>
+        </nav>
+    </header>
+
+    <main id="main" class="wide-main">
+
+        <section class="table-section">
+            <header>
+                <h2>Submission Records</h2>
+                <p>Track your submitted assignments and review status.</p>
+            </header>
+
+            <table>
+                <caption>My Assignment Submissions</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Assignment</th>
+                        <th scope="col">Submission Date</th>
+                        <th scope="col">Submission Type</th>
+                        <th scope="col">Attachment</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Instructor Feedback</th>
+                    </tr>
+                </thead>
+
+                <tbody id="submissionHistory">
+                    <tr>
+                        <td>HTML Project</td>
+                        <td>14 November 2026</td>
+                        <td>File</td>
+                        <td>—</td>
+                        <td>Submitted</td>
+                        <td>Awaiting Review</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Assignment Tracker.</p>
+    </footer>
+
+    <script src="../js/storage.js"></script>
+    <script src="../js/submissions.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Assignment Tracker</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+    <meta name="theme-color" content="#202124">
+</head>
+
+<body>
+
+    <a href="#main" class="skip-link">Skip to registration form</a>
+
+    <header>
+        <h1><img src="assets/logo.svg" alt="Assignment Tracker" class="brand-logo"></h1>
+
+        <nav aria-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section class="auth-wrapper">
+            <article class="auth-card">
+
+                <header>
+                    <h2>Create Your Account</h2>
+                    <p>Create a student or instructor account to access the assignment portal.</p>
+                </header>
+
+                <form id="registerForm" action="#" method="post">
+
+                    <fieldset>
+                        <legend>Personal Information</legend>
+
+                        <label for="name">Full Name:</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            autocomplete="name"
+                            required>
+
+                        <label for="email">University Email:</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="name@lpu.in"
+                            autocomplete="email"
+                            required>
+
+                        <div id="registrationNumberField" hidden>
+                            <label for="registrationNumber">Student Registration Number:</label>
+                            <input
+                                type="text"
+                                id="registrationNumber"
+                                name="registrationNumber"
+                                inputmode="numeric"
+                                pattern="[0-9]+"
+                                placeholder="Enter numeric registration number">
+                        </div>
+
+                        <label for="password">Password:</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            minlength="8"
+                            autocomplete="new-password"
+                            required>
+
+                        <label for="confirmPassword">Confirm Password:</label>
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            minlength="8"
+                            autocomplete="new-password"
+                            required>
+
+                        <label for="role">Select Your Role:</label>
+
+                        <select id="role" name="role" required>
+                            <option value="">Choose Role</option>
+                            <option value="student">Student</option>
+                            <option value="instructor">Instructor</option>
+                        </select>
+
+                        <button type="submit">Register</button>
+
+                    </fieldset>
+
+                </form>
+
+                <footer>
+                    <p>
+                        Already have an account?
+                        <a href="login.html">Login here</a>
+                    </p>
+                </footer>
+
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Assignment Tracker.</p>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

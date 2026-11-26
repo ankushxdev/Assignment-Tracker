@@ -1,0 +1,7 @@
+.auth-wrapper{min-height:65vh;display:flex;justify-content:center;align-items:center;padding:38px 0}
+.auth-card{width:100%;max-width:470px;background:#fff;border:1px solid var(--border);border-radius:20px;padding:36px;box-shadow:0 18px 55px rgba(32,33,36,.1);animation:fadeIn .4s ease}
+.auth-card>header{text-align:center;margin-bottom:26px}.auth-card>header h2{font-size:1.8rem;margin-bottom:8px}.auth-card>header p{color:var(--muted);font-size:.94rem}
+.auth-card fieldset{border:0;padding:0}.auth-card legend{font-size:.9rem;color:var(--muted);padding:0;margin-bottom:14px}.auth-card label{margin-top:17px}.auth-card input,.auth-card select{min-height:47px}.auth-card button[type=submit]{display:flex;width:100%;margin-top:26px;min-height:48px}
+.auth-card>footer{margin-top:23px;text-align:center;border-top:1px solid var(--border);padding-top:20px}.auth-card>footer p{color:var(--muted);font-size:.92rem;margin:0}.auth-card>footer a{color:var(--primary-dark);font-weight:750}.auth-card>footer a:hover{text-decoration:underline}
+.auth-card input[aria-invalid=true]{border-color:var(--danger);background:#fffafa}.auth-card input[aria-invalid=true]:focus{box-shadow:0 0 0 3px rgba(220,61,67,.1)}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}

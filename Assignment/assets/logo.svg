@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 72" role="img" aria-label="Assignment Tracker">
+  <rect x="0" y="4" width="64" height="64" rx="16" fill="#242424"/>
+  <path d="M12 24c8-4 15-3 20 2v25c-6-5-13-6-20-2V24Z" fill="none" stroke="#ff8617" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M52 24c-8-4-15-3-20 2v25c6-5 13-6 20-2V24Z" fill="none" stroke="#ff8617" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m21 17 11-7 11 7-11 7-11-7Z" fill="#fff"/>
+  <path d="M32 24v5" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <text x="78" y="34" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="750" fill="#fff">Assignment</text>
+  <text x="78" y="58" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="750" fill="#ff8617">Tracker</text>
+</svg>

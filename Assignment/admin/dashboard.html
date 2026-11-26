@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Assignment Tracker</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+    <meta name="theme-color" content="#202124">
+</head>
+
+<body>
+
+    <header>
+        <h1><img src="../assets/mark.svg" alt="" class="brand-mark">Administrator Dashboard</h1>
+
+        <nav aria-label="Admin Navigation">
+            <a href="dashboard.html" aria-current="page">Dashboard</a>
+            <a href="../index.html">Home</a>
+            <a href="../login.html">Logout</a>
+        </nav>
+    </header>
+
+    <main id="main" class="wide-main">
+
+        <section class="stats-grid">
+            <header>
+                <h2>Platform Overview</h2>
+                <p>Monitor the overall assignment management system.</p>
+            </header>
+
+            <article>
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </article>
+
+            <article>
+                <h3>Total Instructors</h3>
+                <p id="totalInstructors">0</p>
+            </article>
+
+            <article>
+                <h3>Total Assignments</h3>
+                <p id="totalAssignments">0</p>
+            </article>
+
+            <article>
+                <h3>Total Submissions</h3>
+                <p id="totalSubmissions">0</p>
+            </article>
+        </section>
+
+        <section class="table-section">
+            <header>
+                <h2>User Management</h2>
+            </header>
+
+            <table>
+                <caption>Registered Users</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">User Name</th>
+                        <th scope="col">Registration Number</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Role</th>
+                        <th scope="col">Account Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="userList">
+                    <tr>
+                        <td>Aman Sharma</td>
+                        <td>12614878</td>
+                        <td>aman@example.com</td>
+                        <td>Student</td>
+                        <td>Active</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+        <section class="table-section">
+            <header>
+                <h2>Assignment Monitoring</h2>
+            </header>
+
+            <table>
+                <caption>All Platform Assignments</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Assignment</th>
+                        <th scope="col">Course</th>
+                        <th scope="col">Instructor</th>
+                        <th scope="col">Deadline</th>
+                        <th scope="col">Submissions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="adminAssignmentList">
+                    <tr>
+                        <td>HTML Project</td>
+                        <td>CSE326</td>
+                        <td>Instructor 1</td>
+                        <td>15 November 2026</td>
+                        <td>20</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+        <aside>
+            <h2>System Information</h2>
+            <p>Monitor users, assignments and submission activities.</p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Assignment Tracker.</p>
+    </footer>
+
+    <script src="../js/storage.js"></script>
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>

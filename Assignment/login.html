@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Assignment Tracker</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+    <meta name="theme-color" content="#202124">
+</head>
+
+<body>
+
+    <a href="#main" class="skip-link">Skip to login form</a>
+
+    <header>
+        <h1><img src="assets/logo.svg" alt="Assignment Tracker" class="brand-logo"></h1>
+
+        <nav aria-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section class="auth-wrapper">
+            <article class="auth-card">
+
+                <header>
+                    <h2>Welcome Back</h2>
+                    <p>Students use their numeric registration number. Instructors and administrators use email.</p>
+                </header>
+
+                <form id="loginForm" action="#" method="post">
+
+                    <fieldset>
+                        <legend>Login Credentials</legend>
+
+                        <label for="identifier">Student Registration Number / Staff Email:</label>
+                        <input
+                            type="text"
+                            id="identifier"
+                            name="identifier"
+                            placeholder="Enter registration number or staff email"
+                            autocomplete="username"
+                            required>
+
+                        <label for="password">Password:</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required>
+
+                        <button type="submit">Login</button>
+
+                    </fieldset>
+
+                </form>
+
+                <footer>
+                    <p>
+                        Don't have an account?
+                        <a href="register.html">Register here</a>
+                    </p>
+                </footer>
+
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Assignment Tracker.</p>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

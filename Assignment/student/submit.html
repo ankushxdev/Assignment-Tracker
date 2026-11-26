@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Assignment | Student</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+    <meta name="theme-color" content="#202124">
+</head>
+
+<body>
+
+    <header>
+        <h1><img src="../assets/mark.svg" alt="" class="brand-mark">Assignment Submission</h1>
+
+        <nav aria-label="Student Navigation">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="assignments.html">Assignments</a>
+            <a href="submissions.html">Submissions</a>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section>
+            <header>
+                <h2>Submit Your Work</h2>
+                <p>Upload your assignment or provide a submission link.</p>
+            </header>
+
+            <form id="submissionForm" action="#" method="post"
+                enctype="multipart/form-data">
+
+                <fieldset>
+                    <legend>Submission Details</legend>
+
+                    <label for="assignment">Select Assignment:</label>
+
+                    <select id="assignment" name="assignment" required>
+                        <option value="">Choose Assignment</option>
+                    </select>
+
+                    <label for="file">Upload Assignment File:</label>
+
+                    <input type="file" id="file" name="file"
+                        accept=".pdf,.doc,.docx,.zip,.html,.css,.js">
+                    <p>For this browser-storage demonstration, keep files under 300 KB.</p>
+
+                    <p>OR provide an external submission link.</p>
+
+                    <label for="submissionLink">Submission Link:</label>
+
+                    <input type="url" id="submissionLink"
+                        name="submissionLink"
+                        placeholder="https://example.com">
+
+                    <label for="remarks">Additional Remarks:</label>
+
+                    <textarea id="remarks" name="remarks"
+                        rows="5"
+                        placeholder="Write your remarks here"></textarea>
+
+                    <button type="submit">Submit Assignment</button>
+
+                </fieldset>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Assignment Tracker.</p>
+    </footer>
+
+    <script src="../js/storage.js"></script>
+    <script src="../js/submissions.js"></script>
+
+</body>
+</html>

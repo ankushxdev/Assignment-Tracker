@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | Assignment Tracker</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+    <meta name="theme-color" content="#202124">
+</head>
+
+<body>
+
+    <header>
+        <h1><img src="../assets/mark.svg" alt="" class="brand-mark">Student Dashboard</h1>
+
+        <nav aria-label="Student Navigation">
+            <a href="dashboard.html" aria-current="page">Dashboard</a>
+            <a href="assignments.html">Assignments</a>
+            <a href="submissions.html">My Submissions</a>
+            <a href="../login.html">Logout</a>
+        </nav>
+    </header>
+
+    <main id="main" class="wide-main">
+
+        <section class="stats-grid">
+            <header>
+                <h2>Welcome, <span id="studentWelcomeName">Student</span>!</h2>
+                <p>Here's your academic assignment overview.</p>
+            </header>
+
+            <article>
+                <h3>Total Assignments</h3>
+                <p id="totalAssignments">0</p>
+            </article>
+
+            <article>
+                <h3>Pending</h3>
+                <p id="pendingAssignments">0</p>
+            </article>
+
+            <article>
+                <h3>Submitted</h3>
+                <p id="submittedAssignments">0</p>
+            </article>
+
+            <article>
+                <h3>Overdue</h3>
+                <p id="overdueAssignments">0</p>
+            </article>
+        </section>
+
+        <section class="table-section">
+            <header>
+                <h2>Upcoming Deadlines</h2>
+            </header>
+
+            <table>
+                <caption>Upcoming Assignments</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Assignment</th>
+                        <th scope="col">Course</th>
+                        <th scope="col">Due Date</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="upcomingAssignments">
+                    <tr>
+                        <td>HTML Project</td>
+                        <td>CSE326</td>
+                        <td>15 November 2026</td>
+                        <td>Pending</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Quick Actions</h2>
+
+            <ul>
+                <li><a href="assignments.html">View Assignments</a></li>
+                <li><a href="submit.html">Submit Assignment</a></li>
+                <li><a href="submissions.html">Track Submissions</a></li>
+            </ul>
+        </section>
+
+        <aside>
+            <h2>Reminder</h2>
+            <p>Complete your pending assignments before their deadlines.</p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Assignment Tracker.</p>
+    </footer>
+
+    <script src="../js/storage.js"></script>
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>
